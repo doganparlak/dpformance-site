@@ -19,12 +19,12 @@ export const I18N = {
       ctaAria: 'Learn more about our services',
     },
     founder: {
-      title: 'Meet the Founder',
       role: 'Data Scientist',
-      p1:
-        'Dogan holds a BSc in Electrical and Electronics Engineering and an MSc in Computer Science from the University of Zurich with a major in Data Science and a minor in Banking and Finance. His work bridges data science and football strategy, combining academic rigor with practical impact.',
-      p2:
-        'He has utilized FIFA and UEFA data, accessed under agreement and with their courtesy, in advanced football analytics initiatives, developing projects such as an open-source implementation of FIFA’s Enhanced Football Intelligence framework, player workload analysis, technical metric automation, tactical inference models, and dynamic match reporting. These efforts utilized tracking data, event data, competition data, as well as OPTA and Transfermarkt datasets to generate strategic insights and improve performance evaluation workflows. Prior to founding DPformance, he worked as an Artificial Intelligence Engineer, developing intelligent systems that merge human understanding with machine insight.',
+      education: 'Education',
+      degree: 'After a BSc in Electrical and Electronics Engineering, Dogan earned an MSc in Computer Science at the University of Zurich.',
+      focus: 'Major in Data Science · Minor in Banking and Finance',
+      experience: 'Professional background',
+      background: 'Before founding DPformance, Dogan worked as an AI engineer. He now advises clients on football analytics and is a co-founder of ScoutWise, a football analysis platform.',
     },
     consultancy: {
       title: 'Consultancy',
@@ -67,50 +67,16 @@ export const I18N = {
       },
     },
     scoutwise: {
-      badge: 'New • AI-Powered Scouting & Recruitment Intelligence',
-      title: 'Your Intelligent Football Scouting Companion',
-      desc: {
-        beforeLeagues:
-          'ScoutWise turns football data into an end-to-end scouting workflow across',
-        leaguesHighlight: '113 leagues worldwide',
-        afterLeagues:
-          ' and ',
-        playersHighlight: '52,000+ players',
-        afterPlayers:
-          ', powered by ',
-        statsHighlight: '75+ stats',
-        afterStats:
-          '. Use the core product to follow Weekly Top Searches, filter the Player Pool, review player cards with potential and form computations, and compare profiles in the Matchup Center; with ScoutWise Pro, define your',
-        strategyHighlight: 'team strategy & scouting philosophy',
-        afterStrategy:
-          ' so chat, metric interpretations, portfolio tracking and scouting reports are shaped around players who genuinely fit your game model.',
-      },
-      features: {
-        weekly: {
-          title: 'Weekly Top Searches',
-          text: 'Highlights the 10 players receiving the most user attention that week, giving you a quick read on current scouting momentum.',
-        },
-        pool: {
-          title: 'Player Pool',
-          text: 'Filter by identity, team, league, role, age and physical profile, then review player cards with computed Potential and Form scores.',
-        },
-        matchup: {
-          title: 'Matchup Center',
-          text: 'Compare two selected players side by side through shared metrics, structured tables, charts and focused visual views.',
-        },
-        pro: {
-          title: 'Strategy / Scouting Philosophy',
-          text: 'A ScoutWise Pro capability: define your strategy and scouting philosophy so profiles are interpreted through the lens of your game model.',
-        },
-        chat: {
-          title: 'Pro Chat',
-          text: 'A ScoutWise Pro capability: ask by player name or desired profile and get player cards, metric visuals and context-aware interpretations.',
-        },
-        reports: {
-          title: 'Professional Scouting Reports',
-          text: 'Track players in a portfolio and generate in-depth reports with role analysis, strengths, concerns and fit against your team model.',
-        },
-      },
+      badge: 'Web · iOS · Android',
+      title: 'From player discovery to match preparation',
+      stats: ['120+ leagues', '60,000+ players', '180+ metrics'],
+      features: [
+        { title: 'Player discovery and fit', text: 'Describe your ideal player to ScoutWise Assistant. Compare candidates in the Player Pool and assess their fit for your team, league and tactics.' },
+        { title: 'Enterprise portal', text: 'Review player, team and coach reports. Compare how opponents play across leagues and share your analysis through the Report Center.' },
+        { title: 'Tactic Board', text: 'Animate player runs and ball movement. Export your match plan as a video to share with your coaching staff.' },
+        { title: 'ScoutWise Mobile', text: 'Follow players and teams on iOS and Android. Compare performances, build portfolios and read pre-match and post-match reports.' },
+        { title: 'Individual access', text: 'Create an account and verify your email to start with 5 free analyses. Buy additional analysis packs directly in the portal.' },
+      ],
       cta: 'Explore ScoutWise.ai',
     },
     contact: {
@@ -153,16 +119,16 @@ export const I18N = {
       badge: 'Previous Works',
       title: 'Selected Work',
       subtitle:
-        'A collection of UEFA & FIFA projects, academic research, and independent analytical work.',
+        'A collection of UEFA & FIFA projects, academic research, and independent projects.',
       tabs: {
         uefa: 'UEFA',
         fifa: 'FIFA',
         academic: 'Academy R&D',
-        independent: 'Independent',
+        independent: 'Independent Projects',
       },
       empty: {
         default: 'No items yet.',
-        independent: 'Add independent projects when ready.',
+        independent: 'No independent projects yet.',
       },
       readMore: 'Read more',
       viewPdf: 'View PDF',
@@ -176,35 +142,40 @@ export const I18N = {
       },
       items: {
         uefa: {
+          operations: {
+            title: 'Football Data Operations – UEFA Performance Analysis Department',
+            p1: 'DPformance provides ongoing consultancy to UEFA’s Performance Analysis Department on football data operations.',
+            duration: '2+ years · Ongoing',
+          },
           workload: {
-            title: 'Player Workload Analysis – UEFA Intelligence Center',
-            p1: 'Integrated Transfermarkt, OPTA, and UEFA’s FAME data to analyze multi-season player workload...',
+            title: 'Player Workload Analysis – UEFA Intelligence Centre',
+            p1: 'Integrated Transfermarkt, OPTA, and UEFA’s FAME data to analyze multi-season player workload.',
           },
           tech: {
             title: 'Technical Metric Implementation – UEFA Performance Analysis Department',
-            p1: 'Developed methodologies and automated core performance metrics from UEFA tracking and event data...',
+            p1: 'Developed methodologies and automated core performance metrics from UEFA tracking and event data.',
           },
         },
         fifa: {
           efi: {
             title: 'An Open-Source Implementation of FIFA’s Enhanced Football Intelligence',
-            p1: 'Open-source implementation of FIFA’s E.F.I. metrics...',
+            p1: 'Open-source implementation of FIFA’s E.F.I. metrics.',
           },
         },
         academic: {
           shapeGraphs: {
             title: 'Shape Graphs and Tactical Inference',
-            p1: 'Introduced shape graphs to capture formations frame-by-frame...',
+            p1: 'Introduced shape graphs to capture formations frame-by-frame.',
           },
           clustering: {
             title: 'Clustering Passing Patterns',
-            p1: 'Clustering passing patterns by building spatial networks...',
+            p1: 'Clustering passing patterns by building spatial networks.',
           },
         },
         independent: {
           cornerKicks: {
             title: 'Corner Kick Strategy Identification',
-            p1: 'Analyzed corner kicks to identify patterns, strategies, and player movements...',
+            p1: 'DPformance analysed player movement during corner kicks to identify recurring routines and tactical patterns.',
           },
         },
       },
@@ -228,12 +199,12 @@ export const I18N = {
       ctaAria: 'Hizmetlerimiz hakkında daha fazla bilgi edinin',
     },
     founder: {
-      title: 'Kurucu ile Tanışın',
       role: 'Veri Bilimci',
-      p1:
-        'Dogan, Elektrik-Elektronik Mühendisliği lisansına ve Zürih Üniversitesi’nden (University of Zurich) Veri Bilimi odaklı Bilgisayar Bilimleri yüksek lisansına sahiptir; Bankacılık ve Finans alanında da yan dal yapmıştır. Çalışmaları, akademik titizlik ile pratik etkiyi birleştirerek veri bilimi ile futbol stratejisi arasında köprü kurar.',
-      p2:
-        'FIFA ve UEFA verilerini, ilgili kurumlarla yapılan anlaşma ve izinler kapsamında kullanarak ileri futbol analitiği çalışmaları yürütmüştür. FIFA’nın Enhanced Football Intelligence çerçevesinin açık kaynak uygulaması, oyuncu yük analizi, teknik metrik otomasyonu, taktik çıkarım modelleri ve dinamik maç raporlama gibi projeler geliştirmiştir. Bu çalışmalar; takip (tracking), olay (event) ve organizasyon (competition) verilerinin yanı sıra OPTA ve Transfermarkt veri setlerini kullanarak stratejik içgörüler üretmiş ve performans değerlendirme iş akışlarını iyileştirmiştir. DPformance’ı kurmadan önce Yapay Zekâ Mühendisi olarak, insan anlayışını makine içgörüsüyle birleştiren sistemler geliştirmiştir.',
+      education: 'Eğitim',
+      degree: 'Elektrik-Elektronik Mühendisliği lisansının ardından Zürih Üniversitesi’nde Bilgisayar Bilimleri yüksek lisansını tamamladı.',
+      focus: 'Veri Bilimi ana dalı · Bankacılık ve Finans yan dalı',
+      experience: 'Mesleki deneyim',
+      background: 'DPformance’ı kurmadan önce yapay zekâ mühendisi olarak çalıştı. Bugün futbol analitiği alanında danışmanlık veriyor. Aynı zamanda futbol analiz platformu ScoutWise’ın kurucu ortağı.',
     },
     consultancy: {
       title: 'Danışmanlık',
@@ -276,48 +247,16 @@ export const I18N = {
       },
     },
     scoutwise: {
-      badge: 'Yeni • Yapay Zekâ Destekli Oyuncu Keşfi & Transfer Analitiği',
-      title: 'Akıllı Oyuncu Keşfi Mentörün',
-      desc: {
-        beforeLeagues:
-          'ScoutWise; futbol verisini uçtan uca bir oyuncu keşfi akışına dönüştüren yapay zekâ destekli bir platformdur. Dünya genelinde ',
-        leaguesHighlight: '113 lig',
-        afterLeagues: ' ve ',
-        playersHighlight: '52.000+ oyuncuyu',
-        afterPlayers: ' kapsar — ',
-        statsHighlight: '75+ istatistik',
-        afterStats:
-          ' ile karar süreçlerinizi destekler. Temel üründe Haftanın En Çok Arananları ile güncel ilgiyi takip edebilir, Oyuncu Havuzu’nu filtreleyebilir, Potansiyel ve Form hesaplamaları içeren oyuncu kartlarını inceleyebilir ve Eşleşme Merkezi’nde profilleri yan yana karşılaştırabilirsiniz; ScoutWise Pro ile ',
-        strategyHighlight: 'takım stratejinizi ve oyuncu keşfi felsefenizi',
-        afterStrategy:
-          ' tanımlayarak sohbet, metrik yorumları, portföy takibi ve oyuncu keşfi raporlarını oyun modelinize gerçekten uyan profiller etrafında şekillendirebilirsiniz.',
-      },
-      features: {
-        weekly: {
-          title: 'Haftanın En Çok Arananları',
-          text: 'O hafta kullanıcıların en çok ilgi gösterdiği 10 oyuncuyu öne çıkararak güncel scouting ilgisini hızlıca gösterir.',
-        },
-        pool: {
-          title: 'Oyuncu Havuzu',
-          text: 'Oyuncuları kimlik, takım, lig, rol, yaş ve fiziksel profile göre filtreleyin; hesaplanan Potansiyel ve Form puanlarıyla inceleyin.',
-        },
-        matchup: {
-          title: 'Eşleşme Merkezi',
-          text: 'İki seçili oyuncuyu ortak metrikler, tablolar, grafikler ve odaklı görsel alanlarla yan yana karşılaştırın.',
-        },
-        pro: {
-          title: 'Strateji / Oyuncu Keşfi Felsefesi',
-          text: 'Bir ScoutWise Pro özelliği: stratejinizi ve oyuncu keşfi felsefenizi tanımlayın; profiller oyun modelinizin bakış açısıyla yorumlansın.',
-        },
-        chat: {
-          title: 'Pro Sohbet',
-          text: 'Bir ScoutWise Pro özelliği: oyuncu ismiyle ya da aradığınız profille sorun; oyuncu kartları, metrik görselleri ve bağlama duyarlı yorumlar alın.',
-        },
-        reports: {
-          title: 'Profesyonel Oyuncu Keşfi Raporları',
-          text: 'İzlediğiniz oyuncuları portföyünüzde takip edin; rol analizi, güçlü yönler, endişeler ve takım modelinize uyumu içeren detaylı raporlar üretin.',
-        },
-      },
+      badge: 'Web · iOS · Android',
+      title: 'Oyuncu keşfinden maç hazırlığına',
+      stats: ['120+ lig', '60.000+ oyuncu', '180+ metrik'],
+      features: [
+        { title: 'Oyuncu keşfi ve uyum', text: 'ScoutWise Asistan’a aradığınız profili tarif edin. Oyuncu Havuzu’ndaki adayları karşılaştırın, takıma, lige ve stratejiye uyumlarını inceleyin.' },
+        { title: 'Enterprise portalı', text: 'Oyuncu, takım ve teknik direktör raporlarını inceleyin. Rakibin oyun tarzını lig verileriyle karşılaştırın, analizlerinizi Rapor Merkezi’nden paylaşın.' },
+        { title: 'Taktik Tahtası', text: 'Oyuncu ve top hareketlerini canlandırın. Maç planınızı video olarak dışa aktarıp ekibinizle paylaşın.' },
+        { title: 'ScoutWise Mobil', text: 'iOS ve Android’de oyuncu ve takımları takip edin. Performansları karşılaştırın, portföy oluşturun ve maç öncesi ve sonrası raporlarını okuyun.' },
+        { title: 'Bireysel erişim', text: 'Hesabınızı oluşturup e-posta adresinizi doğrulayarak 5 ücretsiz analiz hakkıyla başlayın. Ek analiz paketlerini doğrudan portaldan satın alın.' },
+      ],
       cta: 'ScoutWise.ai’ı keşfet',
     },
     contact: {
@@ -359,16 +298,16 @@ export const I18N = {
     works: {
       badge: 'Önceki Çalışmalar',
       title: 'Seçilmiş Çalışmalar',
-      subtitle: 'UEFA & FIFA projeleri, akademik araştırmalar ve bağımsız analiz çalışmalarından bir seçki.',
+      subtitle: 'UEFA & FIFA projeleri, akademik araştırmalar ve bağımsız projelerden bir seçki.',
       tabs: {
         uefa: 'UEFA',
         fifa: 'FIFA',
         academic: 'Akademi Ar-Ge',
-        independent: 'Bağımsız',
+        independent: 'Bağımsız Projeler',
       },
       empty: {
         default: 'Henüz içerik yok.',
-        independent: 'Hazır olduğunuzda bağımsız projeleri ekleyin.',
+        independent: 'Henüz bağımsız proje yok.',
       },
       readMore: 'Detaylar',
       viewPdf: 'PDF Görüntüle',
@@ -382,35 +321,40 @@ export const I18N = {
       },
       items: {
         uefa: {
+          operations: {
+            title: 'Futbol Veri Operasyonları – UEFA Performans Analiz Departmanı',
+            p1: 'DPformance, UEFA Performans Analiz Departmanı’na futbol verilerinin yönetimi ve işlenmesi konusunda danışmanlık veriyor.',
+            duration: '2+ yıl · Devam ediyor',
+          },
           workload: {
-            title: 'Oyuncu İş Yükü Analizi – UEFA Intelligence Center',
-            p1: 'Transfermarkt, OPTA ve UEFA FAME verilerini entegre ederek çok sezonlu oyuncu iş yükünü analiz etti...',
+            title: 'Oyuncu İş Yükü Analizi – UEFA Araştırma ve Analiz Merkezi',
+            p1: 'Transfermarkt, OPTA ve UEFA FAME verilerini entegre ederek çok sezonlu oyuncu iş yükünü analiz etti.',
           },
           tech: {
             title: 'Metrik Otomatizasyonu – UEFA Performans Analiz Departmanı',
-            p1: 'UEFA tracking ve event verilerinden performans metriklerini otomatikleştiren yöntemler geliştirdi...',
+            p1: 'UEFA tracking ve event verilerinden performans metriklerini otomatikleştiren yöntemler geliştirdi.',
           },
         },
         fifa: {
           efi: {
-            title: 'FIFA Enhanced Football Intelligence için Açık Kaynak Oluşturma',
-            p1: 'FIFA’nın E.F.I. metriklerinin açık kaynak haline getirdi...',
+            title: 'FIFA’nın Gelişmiş Futbol Analitiği (EFI) Metrikleri için Açık Kaynak Uygulama',
+            p1: 'FIFA’nın EFI metriklerini hesaplayan açık kaynaklı bir uygulama geliştirildi.',
           },
         },
         academic: {
           shapeGraphs: {
-            title: 'Shape Graphs ve Taktik Çıkarım',
-            p1: 'Formasyonları görüntü bazında sınıflandırmak için shape graphs yaklaşımını sundu...',
+            title: 'Diziliş Grafikleri ve Taktik Çıkarım',
+            p1: 'Takım dizilişlerini kare kare incelemek için oyuncuların konumsal ilişkilerini gösteren diziliş grafikleri geliştirildi.',
           },
           clustering: {
             title: 'Pas Örüntülerini Kümeleme',
-            p1: 'Mekânsal ağlar oluşturarak pas örüntülerini kümeledi...',
+            p1: 'Mekânsal ağlar oluşturarak pas örüntülerini kümeledi.',
           },
         },
         independent: {
           cornerKicks: {
             title: 'Korner Stratejisi Tanımlama',
-            p1: 'Kornerleri analiz ederek örüntüler, stratejiler ve oyuncu hareketlerini belirledi...',
+            p1: 'DPformance, kornerlerdeki oyuncu hareketlerini inceleyerek tekrarlanan organizasyonları ve taktik tercihleri belirledi.',
           },
         },
       },
