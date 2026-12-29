@@ -92,9 +92,11 @@ export default function Home() {
         <button aria-pressed={light} onClick={()=>chooseTheme(true)}>{tr?'Açık':'Light'}</button>
         <button aria-pressed={!light} onClick={()=>chooseTheme(false)}>{tr?'Koyu':'Dark'}</button>
       </div>
-      <button className="language" aria-label={t.langToggle.aria} onClick={()=>switchLang(tr?'en':'tr')}>
-        <span className={tr?'active':''}>TR</span> / <span className={!tr?'active':''}>EN</span>
-      </button>
+      <div className="language" role="group" aria-label={t.langToggle.aria}>
+        <button type="button" aria-label="Türkçe" aria-pressed={tr} onClick={()=>switchLang('tr')}>TR</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" aria-label="English" aria-pressed={!tr} onClick={()=>switchLang('en')}>EN</button>
+      </div>
       <button className="menu" aria-expanded={menu} aria-controls="navigation" onClick={()=>setMenu(!menu)}>{menu?(tr?'Kapat':'Close'):(tr?'Menü':'Menu')}</button>
     </div></header>
     <main onClick={()=>setMenu(false)}>

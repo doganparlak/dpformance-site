@@ -5,7 +5,7 @@ body,h1,h2,h3,h4,p,figure,ul{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--font-geist-sans),Arial,sans-serif}
 a,button{color:inherit;text-decoration:none;cursor:pointer;transition:color .2s,background .2s}
 button,input,textarea{font:inherit;border:0;border-radius:0;background:none;padding:0}
-a:hover,button:hover,.active,em{color:var(--accent)}
+a:hover,button:hover,em{color:var(--accent)}
 .wrap{width:min(88%,1230px);margin:auto}
 header{position:sticky;top:0;background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}
 .bar,nav,.actions,footer,.filters{display:flex;align-items:center}
@@ -144,3 +144,8 @@ small{font-size:11px}
   font-size: 14px;
   color: var(--ink);
 }
+
+.language { display:flex; align-items:center; color:var(--muted) }
+.language button { min-width:26px; min-height:42px; color:var(--ink); transition:none }
+.language button[aria-pressed=true] { color:var(--accent); font-weight:700 }
+@media(max-width:359px){.bar{gap:5px}}
